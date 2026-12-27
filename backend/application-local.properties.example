@@ -1,0 +1,2 @@
+DB_PASSWORD=your_postgres_password
+ADMIN_PASSWORD=choose_a_login_password

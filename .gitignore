@@ -1,0 +1,10 @@
+target/
+node_modules/
+dist/
+application-local.properties
+.vscode/
+.idea/
+.classpath
+.project
+.settings/
+*.log
